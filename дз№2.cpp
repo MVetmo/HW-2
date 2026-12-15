@@ -2,11 +2,15 @@
 
 int main()
 {
-    setlocale(LC_ALL, "rus");
 
-    std::cout << "Привет!" << std::endl;
 
-    return EXIT_SUCCESS;
-    
+    std::string enterword;
+    std::cout << " Привет! " << std::endl;
+    std::cin >> enterword;
+    std::cout << " Привет! " << enterword << std::endl;
+
+
+
+    return 0;
 }
     
