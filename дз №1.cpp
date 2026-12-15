@@ -2,8 +2,11 @@
 
 int main()
 {
-    int number = 978;
-    std::cout << number << std::endl; 
+    int enternumber{};
+    std::cout << "957 "<< std::endl;
+    std::cin >> enternumber ;
+    std::cout <<" 957 is: " << enternumber << std::endl;
+
 
     return 0;
 }
